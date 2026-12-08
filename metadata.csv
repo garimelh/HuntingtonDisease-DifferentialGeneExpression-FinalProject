@@ -1,0 +1,15 @@
+!Sample_title,!Sample_geo_accession,!Sample_description,!Sample_platform_id,tissue,genotype,treatment,Sex,age,age at_treatment,sample group,library
+2.6[8]10_zQ175_NTC_HIP_female_rep1,GSM8685388,Library name: zQ175.68.19,GPL34290,Hippocampus,zQ175,NTC,female,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.68.19
+2.6[8]10_zQ175_HTT-10150_HIP_female_rep1,GSM8685389,Library name: zQ175.68.20,GPL34290,Hippocampus,zQ175,HTT-10150,female,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.68.20
+2.6[8]10_zQ175_HTT-10150_HIP_female_rep2,GSM8685391,Library name: zQ175.68.26,GPL34290,Hippocampus,zQ175,HTT-10150,female,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.68.26
+2.6[8]10_zQ175_NTC_HIP_male_rep1,GSM8685398,Library name: zQ175.71.21,GPL34290,Hippocampus,zQ175,NTC,male,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.71.21
+2.6[8]10_zQ175_HTT-10150_HIP_male_rep1,GSM8685400,Library name: zQ175.71.27,GPL34290,Hippocampus,zQ175,HTT-10150,male,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.71.27
+2.6[8]10_zQ175_NTC_HIP_male_rep2,GSM8685415,Library name: zQ175.78.36,GPL34290,Hippocampus,zQ175,NTC,male,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.78.36
+2.6[8]10_zQ175_HTT-10150_HIP_male_rep3,GSM8685420,Library name: zQ175.81.40,GPL34290,Hippocampus,zQ175,HTT-10150,male,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.81.40
+2.6[8]10_zQ175_NTC_HIP_male_rep3,GSM8685422,Library name: zQ175.81.55,GPL34290,Hippocampus,zQ175,NTC,male,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.81.55
+2.6[8]10_zQ175_HTT-10150_HIP_male_rep4,GSM8685424,Library name: zQ175.82.32,GPL34290,Hippocampus,zQ175,HTT-10150,male,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.82.32
+2.6[8]10_zQ175_NTC_HIP_male_rep4,GSM8685426,Library name: zQ175.82.48,GPL34290,Hippocampus,zQ175,NTC,male,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.82.48
+2.6[8]10_zQ175_HTT-10150_HIP_female_rep3,GSM8685439,Library name: zQ175.87.156,GPL34290,Hippocampus,zQ175,HTT-10150,female,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.87.156
+2.6[8]10_zQ175_NTC_HIP_female_rep3,GSM8685441,Library name: zQ175.87.159,GPL34290,Hippocampus,zQ175,NTC,female,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.87.159
+2.6[8]10_zQ175_HTT-10150_HIP_female_rep4,GSM8685442,Library name: zQ175.88.135,GPL34290,Hippocampus,zQ175,HTT-10150,female,10 months,2+6 months,2.6[8]10_zQ175_HTT-10150_HIP,zQ175.88.135
+2.6[8]10_zQ175_NTC_HIP_female_rep4,GSM8685444,Library name: zQ175.88.151,GPL34290,Hippocampus,zQ175,NTC,female,10 months,2+6 months,2.6[8]10_zQ175_NTC_HIP,zQ175.88.151
