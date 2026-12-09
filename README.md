@@ -29,7 +29,7 @@ git clone https://github.com/garimelh/HuntingtonDisease-DifferentialGeneExpressi
 ```
 2. Once the repository has been cloned, open the HuntingtonDisease-DifferentialGeneExpression-FinalProject folder in CoCalc
 
-3. Open the HD_RNAseq_FinalProject.ipynb notebook using the R kernel
+3. Then, open the HD_RNAseq_FinalProject.ipynb notebook within this folder using the R kernel
 
 4. Now, can run the code by clicking the Run tab and then Run all option 
 
